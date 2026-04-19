@@ -1,0 +1,68 @@
+body {
+    font-family: "Saira Stencil", sans-serif;
+    margin: 0;
+}
+
+.header {
+    background-color: #2C3E50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 24px;
+}
+
+.logo {
+    color: white;
+    font-weight: 500;
+}
+
+.link-item {
+    color: white;
+    text-decoration: none;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+.container {
+    display: flex;
+}
+
+.left-panel {
+    border: 1px solid;
+    flex-basis: 220px;
+}
+
+.content {
+    border: 1px solid;
+    flex-grow: 1;
+    background-color: black;
+}
+
+.content h1 {
+    color: white;
+    text-align: center;
+}
+
+.content p {
+    color: gray;
+    text-align: center;
+}
+
+.menu {
+    color: gray;
+    margin-left: 8px;
+}
+
+.sections{
+    border-color: white;
+    margin-left: 8px;
+    text-decoration: underline;
+    color: gray;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    background: #ccc;
+    padding: 20px;
+}
